@@ -12,3 +12,5 @@ Source: Policy and Legal Advocacy Centre, scan of the certified true copy with t
 `tools/constitution/append.py`.
 
 Not applied here: the sixteen Fifth Alteration Acts of March 2023 under `alterations/` are held as enacted only.
+
+Not yet applied: the Constitution (Sixth Alteration) Act, 2026 (state police), assented 2026-12-08 (<https://statehouse.gov.ng/president-tinubu-signs-into-law-the-state-police-bill/>); no official text of the Act is online yet. See [notes.json](notes.json).
