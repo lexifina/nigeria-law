@@ -177,7 +177,7 @@ COUNTRY = {
                     "of the Federal Republic of Nigeria, 1999. No licence is stated on these copies.",
 }
 
-AI_USE = ["Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote Lexifina's code and chose the sources. No model wrote, "
+AI_USE = ["An AI model wrote Lexifina's code and chose the sources. No model wrote, "
           "summarised or transformed legal text: the code is deterministic and reads the PDFs' text layer."]
 
 COMMON_DECISIONS = [
