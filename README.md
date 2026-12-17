@@ -11,7 +11,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** the Constitution of 1999 as promulgated, with the sixteen Fifth Alteration Acts of 2023 recorded beside it; 558 federal Acts in `acts/`: the Laws of the Federation of Nigeria 2004 (544 Acts, among them the Criminal Code, the Penal Code (Northern States) Federal Provisions Act, the Evidence Act, the Labour Act and the Interpretation Act), the Companies and Allied Matters Act, 2020, and about 25 later Acts (among them the Evidence Act, 2011, the Electoral Act, 2022, the Copyright Act, 2022 and the Terrorism, Money Laundering and Proceeds of Crime Acts, 2022); subsidiary legislation printed under 87 of them, in `subsidiary/`; the 7 recent Acts listed below; and, from FAOLEX and WIPO Lex copies (secondary sources, each commit says so), about 60 more Acts since 2003 (among them the Petroleum Industry Act, 2021, the Electricity Act, 2023, the Freedom of Information Act, 2011, the Nigerian Minerals and Mining Act, 2007 and the Nigeria Customs Service Act, 2023) and 133 federal regulations and rules of court in `subsidiary/`. [`REPRODUCE.md`](REPRODUCE.md) lists sources.
 
-`acts/<short-title>/` holds one file per section or Schedule (`acts/criminal-code-act/section-001.md`); `constitution/` likewise, with the Alteration Acts in `constitution/alterations/`, not yet applied to the sections. An Act re-enacted under the same short title replaces the earlier text in the same folder (the Evidence Act, 2011 replaces the LFN Evidence Act on its day). The 7 recent Acts taken from gazettes before this layout stay in their own folders (`data-protection/sec-037.md` is section 37 of the Nigeria Data Protection Act, 2023).
+`acts/<short-title>/` holds one file per section or Schedule (`acts/criminal-code-act/section-001.md`); `constitution/` likewise, with the Alteration Acts in `constitution/alterations/`, not yet applied to the sections. An Act re-enacted under the same short title replaces the earlier text in the same folder (the Evidence Act, 2011 replaces the LFN Evidence Act on its day). The 7 recent Acts taken from gazettes before this layout keep their first folder names inside `acts/` (`acts/data-protection/sec-037.md` is section 37 of the Nigeria Data Protection Act, 2023).
 
 The text is in English, as the Federal Government Printer prints it.
 
@@ -19,9 +19,9 @@ The text is in English, as the Federal Government Printer prints it.
 
 | Question | Command |
 | --- | --- |
-| Every change to section 37 of the Nigeria Data Protection Act | `git log -p --word-diff -- data-protection/sec-037.md` |
-| Which law wrote each line of section 37? | `git blame data-protection/sec-037.md` |
-| Every version of the Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- data-protection ':!*/README.md'` |
+| Every change to section 37 of the Nigeria Data Protection Act | `git log -p --word-diff --follow -- acts/data-protection/sec-037.md` |
+| Which law wrote each line of section 37? | `git blame acts/data-protection/sec-037.md` |
+| Every version of the Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- acts/data-protection data-protection ':!*/README.md'` |
 | Section 37 as in force on 1 January 2024 | `python tools/on.py 2024-01-01 data-protection sec-037` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add nigeria/national/acts
-python3 tools/law.py show 2026-01-01 nigeria/national/acts/data-protection/sec-037.md
+python3 tools/law.py show 2026-01-01 nigeria/national/acts/acts/data-protection/sec-037.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
