@@ -2,6 +2,16 @@
 "layout": "law folders inside their kind folder",
 "since": "2026-12-17",
 "note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"place": [
+[
+".+-(?:regulations?|rules|orders?|notice|bye-laws?|by-laws?|proclamation)(?:-\\d{4})?",
+"subsidiary/\\g<0>"
+],
+[
+"(?!constitution$|constitucion$)[a-z][a-z0-9-]*",
+"acts/\\g<0>"
+]
+],
 "paths": {
 "data-protection": "acts/data-protection",
 "electoral": "acts/electoral",
